@@ -11,6 +11,12 @@
 *.gch
 *.pch
 
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
 # Compiled Dynamic libraries
 *.so
 *.dylib
@@ -30,3 +36,9 @@
 *.exe
 *.out
 *.app
+<<<<<<< HEAD
+=======
+
+# debug information files
+*.dwo
+>>>>>>> ace976d212e50a1d8dc164713c64f9a6b6b2cd47
